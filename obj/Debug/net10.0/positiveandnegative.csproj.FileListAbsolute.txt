@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\github\positiveandnegative\obj\Debug\net10.0\positiveandnegative.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\github\positiveandnegative\obj\Debug\net10.0\positiveandnegative.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\github\positiveandnegative\obj\Debug\net10.0\positiveandnegative.AssemblyInfo.cs
+C:\Users\User\Desktop\github\positiveandnegative\obj\Debug\net10.0\positiveandnegative.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\github\positiveandnegative\bin\Debug\net10.0\positiveandnegative.exe
+C:\Users\User\Desktop\github\positiveandnegative\bin\Debug\net10.0\positiveandnegative.deps.json
+C:\Users\User\Desktop\github\positiveandnegative\bin\Debug\net10.0\positiveandnegative.runtimeconfig.json
+C:\Users\User\Desktop\github\positiveandnegative\bin\Debug\net10.0\positiveandnegative.dll
+C:\Users\User\Desktop\github\positiveandnegative\bin\Debug\net10.0\positiveandnegative.pdb
+C:\Users\User\Desktop\github\positiveandnegative\obj\Debug\net10.0\positiveandnegative.dll
+C:\Users\User\Desktop\github\positiveandnegative\obj\Debug\net10.0\refint\positiveandnegative.dll
+C:\Users\User\Desktop\github\positiveandnegative\obj\Debug\net10.0\positiveandnegative.pdb
+C:\Users\User\Desktop\github\positiveandnegative\obj\Debug\net10.0\positiveandnegative.genruntimeconfig.cache
+C:\Users\User\Desktop\github\positiveandnegative\obj\Debug\net10.0\ref\positiveandnegative.dll
